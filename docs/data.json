@@ -1,0 +1,80 @@
+{
+  "run_id": "2026-12-06",
+  "repo": "eclipdev/ses-onay",
+  "scripts": {
+    "tr": "Ya, sana bugün başıma gelen şeyi anlatmam lazım. Dur, önce bir şey göstereceğim. Bunu gerçekten beklemiyordum!",
+    "en": "Okay, you are not going to believe what I just found. Wait a second, let me show you something!",
+    "ru": "Слушай, ты не поверишь, что я сегодня нашёл. Подожди, сейчас кое-что покажу!"
+  },
+  "langs": {
+    "tr": [
+      {
+        "label": "Aday 1",
+        "id": "zerre/SES-A",
+        "audio": "audio/2026-12-06-tr-zerre-SES-A.mp3"
+      },
+      {
+        "label": "Aday 2",
+        "id": "okur/default",
+        "audio": "audio/2026-12-06-tr-okur-default.mp3"
+      },
+      {
+        "label": "Aday 3",
+        "id": "zerre/SES-B",
+        "audio": "audio/2026-12-06-tr-zerre-SES-B.mp3"
+      }
+    ],
+    "en": [
+      {
+        "label": "Aday 1",
+        "id": "kokoro/am_fenrir",
+        "audio": "audio/2026-12-06-en-kokoro-am_fenrir.mp3"
+      },
+      {
+        "label": "Aday 2",
+        "id": "kokoro/am_michael",
+        "audio": "audio/2026-12-06-en-kokoro-am_michael.mp3"
+      },
+      {
+        "label": "Aday 3",
+        "id": "kokoro/af_sarah",
+        "audio": "audio/2026-12-06-en-kokoro-af_sarah.mp3"
+      },
+      {
+        "label": "Aday 4",
+        "id": "kokoro/am_puck",
+        "audio": "audio/2026-12-06-en-kokoro-am_puck.mp3"
+      },
+      {
+        "label": "Aday 5",
+        "id": "kokoro/bm_fable",
+        "audio": "audio/2026-12-06-en-kokoro-bm_fable.mp3"
+      },
+      {
+        "label": "Aday 6",
+        "id": "kokoro/af_heart",
+        "audio": "audio/2026-12-06-en-kokoro-af_heart.mp3"
+      },
+      {
+        "label": "Aday 7",
+        "id": "kokoro/bf_emma",
+        "audio": "audio/2026-12-06-en-kokoro-bf_emma.mp3"
+      },
+      {
+        "label": "Aday 8",
+        "id": "kokoro/af_bella",
+        "audio": "audio/2026-12-06-en-kokoro-af_bella.mp3"
+      },
+      {
+        "label": "Aday 9",
+        "id": "kokoro/bm_george",
+        "audio": "audio/2026-12-06-en-kokoro-bm_george.mp3"
+      },
+      {
+        "label": "Aday 10",
+        "id": "kokoro/af_nicole",
+        "audio": "audio/2026-12-06-en-kokoro-af_nicole.mp3"
+      }
+    ]
+  }
+}
