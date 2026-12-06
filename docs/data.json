@@ -10,8 +10,8 @@
     "tr": [
       {
         "label": "Aday 1",
-        "id": "zerre/SES-A",
-        "audio": "audio/2026-12-06-tr-zerre-SES-A.mp3"
+        "id": "yazgi/male-02",
+        "audio": "audio/2026-12-06-tr-yazgi-male-02.mp3"
       },
       {
         "label": "Aday 2",
@@ -20,8 +20,48 @@
       },
       {
         "label": "Aday 3",
+        "id": "yazgi/female-03",
+        "audio": "audio/2026-12-06-tr-yazgi-female-03.mp3"
+      },
+      {
+        "label": "Aday 4",
+        "id": "yazgi/male-01",
+        "audio": "audio/2026-12-06-tr-yazgi-male-01.mp3"
+      },
+      {
+        "label": "Aday 5",
+        "id": "yazgi/female-01",
+        "audio": "audio/2026-12-06-tr-yazgi-female-01.mp3"
+      },
+      {
+        "label": "Aday 6",
+        "id": "yazgi/male-03",
+        "audio": "audio/2026-12-06-tr-yazgi-male-03.mp3"
+      },
+      {
+        "label": "Aday 7",
         "id": "zerre/SES-B",
         "audio": "audio/2026-12-06-tr-zerre-SES-B.mp3"
+      },
+      {
+        "label": "Aday 8",
+        "id": "yazgi/female-04",
+        "audio": "audio/2026-12-06-tr-yazgi-female-04.mp3"
+      },
+      {
+        "label": "Aday 9",
+        "id": "yazgi/female-02",
+        "audio": "audio/2026-12-06-tr-yazgi-female-02.mp3"
+      },
+      {
+        "label": "Aday 10",
+        "id": "zerre/SES-A",
+        "audio": "audio/2026-12-06-tr-zerre-SES-A.mp3"
+      },
+      {
+        "label": "Aday 11",
+        "id": "yazgi/male-04",
+        "audio": "audio/2026-12-06-tr-yazgi-male-04.mp3"
       }
     ],
     "en": [
